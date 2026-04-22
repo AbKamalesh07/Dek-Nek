@@ -1,0 +1,55 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+/* Center container */
+form, .container {
+  background: white;
+  color: black;
+  padding: 30px;
+  margin: 80px auto;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Links */
+a {
+  color: yellow;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+}
+
+/* Headings */
+h1, h2 {
+  margin-top: 30px;
+}
